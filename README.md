@@ -312,7 +312,28 @@ Replace the deployed endpoint with:
 http://127.0.0.1:5000/predict
 ```
 
----
+## 🌐 Live Demo
+
+<p align="center">
+
+<a href="https://intelli-grade.vercel.app/">
+  <img src="https://img.shields.io/badge/Frontend-Live%20Demo-008CFF?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://intelligrade-lpnw.onrender.com/">
+  <img src="https://img.shields.io/badge/Backend-Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
+</a>
+
+</p>
+
+IntelliGrade is deployed and accessible online.
+
+- **Frontend:** React application hosted on Vercel.
+- **Backend:** Flask API hosted on Render.
+
+Experience IntelliGrade directly through the live application:
+
+### [🚀 Launch IntelliGrade](https://intelli-grade.vercel.app/)
 
 ## 🔮 Future Improvements
 
